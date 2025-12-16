@@ -1,0 +1,13 @@
+{
+  "steps": 50000,
+  "batch_size": 4096,
+  "act_size": 10,
+  "dict_size": 320,
+  "k": 3,
+  "lr": 0.0003,
+  "optimizer": "sgd",
+  "momentum": 0.9,
+  "weight_decay": 0.0,
+  "seed": 0,
+  "device": "cuda:0"
+}
